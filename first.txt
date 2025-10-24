@@ -1,0 +1,4 @@
+hello this is Lakshmi, creating my first file
+modified file
+
+because the file u have modiedfied is not informed to git to track
